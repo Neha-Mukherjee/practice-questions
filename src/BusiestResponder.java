@@ -10,6 +10,7 @@ public class BusiestResponder {
         HashMap<String, Long> map = new HashMap<>();
 
         // add minutes for each person
+        //using record because there's two types of input
         for (int i = 0; i < records.length; i++) {
 
             String name = records[i].name();
@@ -17,7 +18,7 @@ public class BusiestResponder {
 
             map.put(name, map.getOrDefault(name, 0L) + minutes);
         }
-
+        //winner is the one with greater value or alphabetically winner
         String winner = "";
         long maxMinutes = -1;
 

@@ -23,7 +23,7 @@ return maxCount;
 }
 
 //time complexity - O(n)
-//space complecity - O(1)
+//space complexity - O(1)
 //We can solve this problem in a single pass because
 // we maintain the current streak length and save the maximum streak length encountered so far.
 // Each element only needs to be compared with its previous element
